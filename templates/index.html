@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SecurePass Analyzer</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>🛡️ SecurePass Analyzer</h1>
+            <p>Analyze your password strength and complexity</p>
+        </div>
+
+        <div class="input-section">
+
+            <label for="password">Enter your password</label>
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password..."
+                    autocomplete="off"
+                >
+
+                <button id="togglePassword" type="button">
+                    Show
+                </button>
+
+            </div>
+
+            <button id="analyzeBtn" type="button">
+                Analyze Password
+            </button>
+
+        </div>
+
+        <div id="results" hidden>
+
+            <div class="result-card">
+
+                <h2 id="strength"></h2>
+
+                <div class="progress-container">
+                    <div id="progress"></div>
+                </div>
+
+                <p id="score"></p>
+
+                <p>
+                    Password Type:
+                    <strong id="passwordType"></strong>
+                </p>
+
+            </div>
+
+            <div class="feedback-card">
+
+                <h3>Security Analysis</h3>
+
+                <ul id="feedback"></ul>
+
+            </div>
+
+        </div>
+
+        <div class="guidelines">
+
+            <h3>How to create a strong password?</h3>
+
+            <ul>
+                <li>Use at least 16 characters.</li>
+                <li>Use random letters, numbers and symbols.</li>
+                <li>Alternatively, use 4–7 unrelated words.</li>
+                <li>Never reuse passwords across accounts.</li>
+            </ul>
+
+        </div>
+
+        <p class="privacy">
+            Your password is analyzed locally through this app's
+            backend and is not intentionally stored.
+            Do not enter your real account passwords into this demo.
+        </p>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

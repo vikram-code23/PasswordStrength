@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #253b56);
+    min-height: 100vh;
+    padding: 40px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #172b4d;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #64748b;
+}
+
+.input-section label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.password-box {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.password-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px 0 0 7px;
+    font-size: 15px;
+}
+
+.password-box button {
+    padding: 0 15px;
+    border: 1px solid #cbd5e1;
+    background: #e2e8f0;
+    cursor: pointer;
+}
+
+#analyzeBtn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#analyzeBtn:hover {
+    background: #1d4ed8;
+}
+
+#results {
+    margin-top: 25px;
+}
+
+#results[hidden] {
+    display: none;
+}
+
+.result-card,
+.feedback-card,
+.guidelines {
+    background: #f8fafc;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.result-card h2 {
+    margin-bottom: 12px;
+}
+
+.progress-container {
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+    background: #16a34a;
+}
+
+.feedback-card h3,
+.guidelines h3 {
+    margin-bottom: 12px;
+    color: #1e293b;
+}
+
+.feedback-card ul,
+.guidelines ul {
+    padding-left: 20px;
+    line-height: 1.9;
+    color: #475569;
+    overflow-wrap: anywhere;
+}
+
+.privacy {
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+.weak {
+    color: #dc2626;
+}
+
+.medium {
+    color: #d97706;
+}
+
+.strong {
+    color: #16a34a;
+}
